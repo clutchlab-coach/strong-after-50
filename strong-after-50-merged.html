@@ -1,0 +1,582 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strong After 50 — Free 7-Day Challenge &amp; Home Programmes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-amber': '#B86B2B',
+        'light-primary': '#1B4332',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8EDE1',
+        'light-on-primary-container': '#0E3727',
+        'light-secondary': '#3B5949',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E3ECE6',
+        'light-on-secondary-container': '#1E3529',
+        'light-tertiary': '#7A4B2A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6E4D4',
+        'light-on-tertiary-container': '#4A2A12',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF5EA',
+        'light-on-background': '#18241E',
+        'light-surface': '#FAF5EA',
+        'light-surface-dim': '#E6DEC9',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F4EDE0',
+        'light-surface-container': '#EDE4D3',
+        'light-surface-container-high': '#E4D9C5',
+        'light-surface-container-highest': '#DDD0BA',
+        'light-on-surface': '#18241E',
+        'light-surface-variant': '#E3ECE6',
+        'light-on-surface-variant': '#3D4B43',
+        'light-outline': '#6E7B73',
+        'light-outline-variant': '#C9C2B4',
+        'light-inverse-surface': '#1B4332',
+        'light-inverse-on-surface': '#FAF5EA',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#D8EDE1',
+        'dark-secondary': '#B9CBBF',
+        'dark-on-secondary': '#1E3529',
+        'dark-secondary-container': '#33493D',
+        'dark-on-secondary-container': '#D5E7DB',
+        'dark-tertiary': '#E8C3A3',
+        'dark-on-tertiary': '#4A2A12',
+        'dark-tertiary-container': '#633B1E',
+        'dark-on-tertiary-container': '#F6E4D4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111A15',
+        'dark-on-background': '#EFE9DC',
+        'dark-surface': '#111A15',
+        'dark-surface-dim': '#111A15',
+        'dark-surface-bright': '#2A3830',
+        'dark-surface-container-lowest': '#0C120E',
+        'dark-surface-container-low': '#16211B',
+        'dark-surface-container': '#1C2A22',
+        'dark-surface-container-high': '#25352C',
+        'dark-surface-container-highest': '#2F4237',
+        'dark-on-surface': '#EFE9DC',
+        'dark-surface-variant': '#33493D',
+        'dark-on-surface-variant': '#C5D0C8',
+        'dark-outline': '#88968D',
+        'dark-outline-variant': '#3A4B41',
+        'dark-inverse-surface': '#FAF5EA',
+        'dark-inverse-on-surface': '#18241E',
+        'dark-inverse-primary': '#1B4332',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">spa</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Strong After 50</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#what-you-get" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">What you get</a>
+          <a href="#three-lifts" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">3 Lifts Starter</a>
+          <a href="#programmes" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Programmes</a>
+          <a href="#faq" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">FAQ</a>
+          <a href="#safety-note" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Safety note</a>
+        </nav>
+
+        <a href="#join-challenge" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Join Free</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section: Bold Headline + Simple Email Sign-Up + Friendly Photo -->
+      <section id="join-challenge" class="bg-light-surface py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Headline, Subcopy, and Simple Email Sign-Up Form -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Free 7-Day Challenge · January 1–7</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+              New Year, Strong After 50: Build Real Strength &amp; Steady Balance
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose">
+              Start the year feeling steady on your feet and confident in your body. Join our free, gentle 7-day movement challenge designed specifically for adults over 50—just 15 minutes a morning at home, with zero equipment.
+            </p>
+
+            <!-- Simple Email Sign-Up Form -->
+            <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm">
+              <form id="challenge-signup-form" class="flex flex-col gap-gutter-md" action="https://clutchlab.kit.com/new-year-strong-after-50" method="get">
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Where should we send your daily challenge videos?</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-4 text-light-on-surface-variant pointer-events-none" aria-hidden="true">mail</span>
+                    <input id="signup-email" type="email" required placeholder="Enter your email address" inputmode="email" aria-describedby="signup-email-hint" class="w-full rounded-md bg-light-surface border border-light-outline text-light-on-surface font-body text-body-md pl-12 pr-gutter-md py-gutter-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+                  </div>
+                  <span id="signup-email-hint" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">100% free · Daily emails Jan 1–7 · Unsubscribe anytime</span>
+                </label>
+
+                <p id="signup-error" role="alert" data-design-text-token="label-md" class="font-label text-label-md text-light-error" hidden>
+                  Please enter a valid email address so we can send your January 1 lesson.
+                </p>
+
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-md md:text-label-lg hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Join the Free 7-Day Challenge</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </form>
+
+              <div id="signup-success" class="flex flex-col gap-gutter-sm py-gutter-sm" hidden>
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">You’re in for January 1–7!</h2>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Check your inbox to confirm your place — and watch for Day 1 on January 1.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Warm Editorial Photograph -->
+          <div class="lg:col-span-6">
+            <figure class="bg-light-surface-container-low rounded-xl p-gutter-sm border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRba7y7mltqnxAMdwAir2JmIYpTVqnu8hsujroVWieK8wh28YwOg2HNwg5DSRkVv7hesU866TgguQ46URquRbYwJan3LEkFib2t4XYR4UJfrz6_IhIeRppNjjxHI81XBlMzXFu-kIsXEvTj8R-D2vWo3Vg7Vd9DhWuj1e9f2RqN2vVKetJ1orpUTeSJ96CkiRZBNdFRG8nWbZEDnb_grW_sxcGdUd2zR344rs1sirzoDGJ-7cPS5om5cqi7Q" alt="A smiling couple in their late fifties and early sixties practicing gentle standing strength and balance movements together in a sunlit living room" class="w-full aspect-[4/3] object-cover rounded-lg">
+              <figcaption data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant px-gutter-sm pt-gutter-sm pb-gutter-xs">
+                15 minutes each morning · Seated and standing options included every day
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- What You Get Each Day Section -->
+      <section id="what-you-get" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Friendly Balance Photo -->
+          <div class="lg:col-span-5 order-2 lg:order-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUqZaFLEmF-tD2_z8TLM1w0QB6C3OhufLiPP0lEGm9SFh0k5RfBtWQNPSq0F6P4PYScfPOwfg9tsdNBf1j7jEPDcTt4B88Bag8VYwWnoXz_EYbif7_Ai6EEyI2Ld5RUSjEQ_zLOB9sWQ9KkF3Hg7Mg6coVtYpynhF-ZA6egtsZFXDPKobvu6hJ9KMrLVn80C9h9IIBtzfIxbQtQAKlTQVZ-YGoUJXWs1MCL3AQp8CX2sb-ASYPntZUgdVUkC5AdA" alt="A friendly man in his late fifties practicing a steady balance stance beside a wooden chair for support in a bright living room" class="w-full aspect-[4/3] object-cover rounded-xl border border-light-outline-variant shadow-sm">
+          </div>
+
+          <!-- Right Column: Clear Daily Deliverables -->
+          <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+                What you get each day (January 1–7)
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose">
+                No complicated routines or soreness-for-the-sake-of-it. Each morning brings one calm, practical step toward steadier balance and everyday strength.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_circle</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">15-minute guided video</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Sent to your inbox each morning, with clear, unhurried coaching you can follow from your living room.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">accessibility_new</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Seated &amp; standing options</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Every movement includes a sturdy-chair variation so you can build confidence safely at your own pace.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_walk</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">One daily balance cue</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  A simple, practical habit—like steady stair stepping or hip stability—you can practice while making coffee.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Printable 7-day tracker</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  A clean one-page checklist for your fridge so you can celebrate each morning you show up.
+                </p>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Introducing the 3 Lifts Starter Program ($24) -->
+      <section id="three-lifts" class="bg-light-surface py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center shadow-sm">
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container">
+                  Continue after January 7 · Optional Starter Program
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance">
+                  Keep your momentum with the 3 Lifts Starter Program — $24
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-primary-container text-pretty max-w-prose">
+                  Once the free 7-day challenge wraps up, you don’t need a complicated gym plan. 3 Lifts Starter teaches three foundational movements that keep daily life effortless: the sit-to-stand squat, the wall or counter push-up, and the band row.
+                </p>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-primary">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary-container mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Step-by-step guidance for all 3 lifts, written for adults over 50</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary-container mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">A 4-week programme: 3 short sessions a week at home — all you need is a sturdy chair and one resistance band</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary-container mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">One-time $24 payment — no subscriptions</span>
+                </li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a id="starter-cta-btn" href="https://buy.stripe.com/14AbIU0LygfbfDf5si7Zu0c" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg md:px-gutter-xl py-gutter-md rounded-md bg-light-surface text-light-primary font-label text-label-md md:text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Get 3 Lifts Starter — $24</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container">
+                  
+                </span>
+              </div>
+
+              <p id="starter-note" data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container bg-light-on-primary-container rounded-md px-gutter-md py-gutter-sm" hidden>
+                
+              </p>
+            </div>
+
+            <div class="lg:col-span-5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcuBQWHTG0A0rN8II_gTFX0Afyb9s0VYmaiBY2Fo2-0EGaxQLXgyCHlhtkwKYohlKWTF5H-pv7WNOGIESxbqtHNrOhxiYjHdfq_s21sTRRIPs5U3lbVBOxum79FvUbffucAVbv3Aiezxx0xUVWJxLled3Rbd0GlyICuwZBP6frN7xbmbBA6Rya4bsoE-MqeAHgvG3DxuRI-bE63_wScLd-fskf0RUmuiWWyNRbOaJwSWTQzbZwS52qX7XHNI8" alt="A confident smiling woman in her early sixties wearing a deep green top performing a controlled dumbbell row in a bright living room" class="w-full aspect-[4/3] object-cover rounded-lg border border-light-on-primary-container shadow-sm">
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Reassuring Safety Note -->
+      
+      <!-- Flagship: 90-Day Natural Vitality Blueprint ($39) — carried over from the previous page -->
+      <section id="blueprint" class="bg-light-surface py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center shadow-sm">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-primary">The flagship programme</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">90-Day Natural Vitality Blueprint — $39</h2>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">One complete PDF programme that puts the five pillars — strength, waist and weight, sleep, Mediterranean-style nutrition, and key nutrients — into a day-by-day plan for the next 12 weeks. Written for men over 50, in plain language, with no equipment beyond dumbbells or bands.</p>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">check</span><span>12-week progressive strength plan — three sessions a week, joint-friendly, with easier options where you need them</span></li>
+                <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">check</span><span>Mediterranean-style nutrition guide — how to build a plate, protein made simple, sample days and shopping lists</span></li>
+                <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">check</span><span>The sleep protocol — a step-by-step evening routine and sleep environment checklist</span></li>
+                <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">check</span><span>Daily habit tracker — one page a week for training, food, sleep and waist measurements</span></li>
+              </ul>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="https://buy.stripe.com/aFacMYfGs8MJ76JbQG7Zu05" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span>Get the Blueprint — $39</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">One payment of $39 — no subscription. Pay securely with Stripe, then email your receipt to spark.promptstudio@gmail.com; your PDF arrives by email, typically within 24 hours.</p>
+            </div>
+            <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-primary">Sound familiar?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">Tired by mid-afternoon. Weaker than you used to be — jars harder to open, bags heavier. Softer around the waist on the same food and the same routine. Sleep that doesn't refresh.</p>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">The answer isn't a miracle pill. It's getting the basics right again, consistently, in a way that fits a 50-plus body and a busy life.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- More programmes — carried over from the previous page -->
+      <section id="programmes" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary">Keep going</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">More programmes</h2>
+            <p class="font-body text-body-md text-light-on-surface text-pretty">Every programme is a one-time payment — no subscriptions. Pay securely with Stripe, then email your receipt to spark.promptstudio@gmail.com; your PDF arrives by email, typically within 24 hours.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_walk</span>
+                  <h3 class="font-title text-title-md text-light-primary">Strong Legs &amp; Balance</h3>
+                </div>
+                <p class="font-label text-label-md text-light-primary">$24 one-time</p>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">A simple 4-week home programme for men over 50, built around the moves everyday life asks of your legs: standing up from a chair, climbing a step, picking things up, and standing steady on one leg. Four moves, three sessions a week, about 20–30 minutes each. All you need is a sturdy chair and a low step.</p>
+                <div class="mt-auto pt-gutter-sm">
+                  <a href="https://buy.stripe.com/5kQeV69i42olezbaMC7Zu0e" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer"><span>Get Strong Legs &amp; Balance — $24</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </article>
+              <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+                  <h3 class="font-title text-title-md text-light-primary">90-Day Vitality Planner</h3>
+                </div>
+                <p class="font-label text-label-md text-light-primary">$19 one-time</p>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">The Blueprint's companion planner: 13 weekly training spreads matched to the programme, a 90-day habit tracker, sleep logs, Day 30/60/90 milestone check-ins, and doctor-visit notes pages. PDF delivered by email after purchase.</p>
+                <div class="mt-auto pt-gutter-sm">
+                  <a href="https://buy.stripe.com/fZu9AM3XKgfb62F3ka7Zu06" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer"><span>Get the Planner — $19</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </article>
+              <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">restaurant</span>
+                  <h3 class="font-title text-title-md text-light-primary">Vitality Meal Plan</h3>
+                </div>
+                <p class="font-label text-label-md text-light-primary">$29 one-time</p>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">A 4-week Mediterranean-style meal plan: a full weekly menu, a grocery list for every week, 12 simple dinner recipes, and a Sunday prep guide. PDF delivered by email after purchase.</p>
+                <div class="mt-auto pt-gutter-sm">
+                  <a href="https://buy.stripe.com/fZu9AM1PC8MJ1MpaMC7Zu07" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer"><span>Get the Meal Plan — $29</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free checklist — carried over from the previous page -->
+      <section id="free-checklist" class="bg-light-surface py-section-sm">
+        <div class="max-w-4xl mx-auto px-gutter-lg">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
+            <span class="font-label text-label-md text-light-primary">Start free</span>
+            <h2 class="font-title text-title-lg text-light-primary text-balance">Free: the 7-Day Vitality Starter Checklist</h2>
+            <p class="font-body text-body-md text-light-on-surface text-pretty">One small habit a day for seven days — a walk after your biggest meal, a steady bedtime, simple protein at breakfast. No gym, no special food, no cost. Education and habits only; always talk to your doctor about your own health.</p>
+            <div>
+              <a href="7-day-vitality-starter-checklist.pdf" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer"><span>Download the free checklist (PDF)</span><span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ — carried over from the previous page -->
+      <section id="faq" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-4xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">Questions</h2>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">Is this medical advice?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">No. Strong After 50 is an educational programme about general lifestyle habits — exercise, nutrition, sleep, and daily routines. It is not medical advice and does not diagnose or treat any condition. Talk to your doctor before starting, especially if you have any health condition or take medication — and talk to your doctor about any testing or treatment you are considering.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">Do I need a gym?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">No. The programmes are designed for home, using dumbbells or resistance bands and bodyweight exercises. If you do have gym access, the same sessions work there too — but it's never required.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">Is it a subscription?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">No. Every programme on this page is a single one-time payment. There are no recurring charges, and the PDF is yours to keep.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">I'm not currently active. Is this for me?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">The programmes were written for men starting from where they are. They begin gently, progress week by week, and include easier options. If you have any injury, condition, or concern, check with your doctor first — and stop and seek advice if anything hurts beyond normal effort.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">How do I receive my programme?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">After paying through Stripe, email your receipt to spark.promptstudio@gmail.com. Your PDF is sent to you by email, typically within 24 hours.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary">What if it's not for me?</h3>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">Email us at spark.promptstudio@gmail.com within 14 days of purchase and we'll refund you. No forms, no fuss.</p>
+            </div>
+        </div>
+      </section>
+
+      <!-- Full disclaimer — carried over verbatim from the previous page -->
+      <section id="disclaimer" class="bg-light-surface py-section-sm">
+        <div class="max-w-4xl mx-auto px-gutter-lg">
+          <h2 class="font-title text-title-md text-light-primary">Important — please read</h2>
+          <p class="font-body text-body-md text-light-on-surface text-pretty">Strong After 50 and the 90-Day Natural Vitality Blueprint are educational programs only. They provide general information about exercise, nutrition, sleep, and lifestyle habits, and are not medical advice. Nothing on this page or in the program diagnoses, treats, cures, or prevents any disease or medical condition, and nothing here is a substitute for the advice of your physician or another qualified health professional. Always consult your physician before beginning this or any exercise or nutrition program, and before making decisions about testing, supplements, or treatment. Individual results vary, and no specific outcome is promised or guaranteed. If you experience pain, dizziness, or any concerning symptom while exercising, stop and seek medical advice.</p>
+        </div>
+      </section>
+
+      <section id="safety-note" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-sm">
+        <div class="max-w-4xl mx-auto px-gutter-lg">
+          <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col sm:flex-row items-start sm:items-center gap-gutter-lg">
+            <div class="w-14 h-14 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">health_and_safety</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary text-balance">Your comfort and safety come first</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+                Check with your doctor before starting. Stop if anything hurts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">spa</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Strong After 50</span>
+        </div>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+          New Year, Strong After 50 · Free 7-Day Challenge (January 1–7)
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('challenge-signup-form');
+      const emailInput = document.getElementById('signup-email');
+      const errorEl = document.getElementById('signup-error');
+      const successEl = document.getElementById('signup-success');
+      const starterBtn = document.getElementById('starter-cta-btn');
+      const starterNote = document.getElementById('starter-note');
+
+      if (form && emailInput && errorEl && successEl) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const value = emailInput.value.trim();
+          const isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+
+          if (!isValid) {
+            emailInput.setAttribute('aria-invalid', 'true');
+            errorEl.hidden = false;
+            emailInput.focus();
+            return;
+          }
+
+          emailInput.removeAttribute('aria-invalid');
+          errorEl.hidden = true;
+          form.hidden = true;
+          successEl.hidden = false;
+        });
+      }
+
+      if (starterBtn && starterNote) {
+        starterBtn.addEventListener('click', function () {
+          starterNote.hidden = !starterNote.hidden;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
